@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Niluu ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{height:100vh;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#0f172a,#1e3a8a,#7c3aed);overflow:hidden;}
+.container{text-align:center;color:white;}
+h1{font-size:45px;margin-bottom:10px;}h2{font-size:30px;margin-bottom:30px;}
+button{padding:15px 35px;font-size:20px;border:none;border-radius:40px;cursor:pointer;margin:10px;transition:.3s;}
+#yes{background:#22c55e;color:white;}#no{background:#ef4444;color:white;position:absolute;}
+.heart{position:absolute;font-size:24px;animation:fall 6s linear infinite;}
+@keyframes fall{0%{transform:translateY(-100px);opacity:1;}100%{transform:translateY(110vh);opacity:0;}}
+</style></head><body>
+<div class="container">
+<h1>Hey Niluu ❤️</h1>
+<h2>Will You Be My Girlfriend? 💍</h2>
+<button id="yes" onclick="yesClick()">YES ❤️</button>
+<button id="no" onmouseover="moveNo()">NO 💔</button>
+</div>
+<script>
+function moveNo(){let btn=document.getElementById("no");btn.style.left=Math.random()*(window.innerWidth-120)+"px";btn.style.top=Math.random()*(window.innerHeight-60)+"px";}
+function yesClick(){document.body.innerHTML=`<div style="display:flex;justify-content:center;align-items:center;flex-direction:column;height:100vh;background:black;"><h1 style="color:white;margin-bottom:20px;">❤️ I Love You Niluu ❤️</h1><h2 style="color:white;">- Rahul</h2><video autoplay controls style="width:90%;max-width:450px;border-radius:15px;"><source src="cat.mp4" type="video/mp4"></video></div>`;}
+setInterval(()=>{let h=document.createElement("div");h.className="heart";h.innerHTML="❤️";h.style.left=Math.random()*100+"vw";document.body.appendChild(h);setTimeout(()=>h.remove(),6000);},300);
+</script></body></html>
